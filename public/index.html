@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>LGU Lost &amp; Found — Lahore Garrison University</title>
+  <meta name="description" content="Report lost and found items on the Lahore Garrison University campus, search reported belongings, and submit verified ownership claims.">
+  <meta name="theme-color" content="#0b1630">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+  <link rel="preload" as="image" href="/img/campus/fountain-ground-1280.webp" imagesrcset="/img/campus/fountain-ground-640.webp 640w, /img/campus/fountain-ground-1280.webp 1280w, /img/campus/fountain-ground-1920.webp 1920w" imagesizes="100vw" fetchpriority="high">
+  <link rel="stylesheet" href="/css/styles.css">
+  <script type="module" src="/js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#app">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="/" class="brand">
+        <span class="brand-mark" aria-hidden="true">L&amp;F</span>
+        <span class="brand-text"><strong>LGU Lost &amp; Found</strong><span>Lahore Garrison University</span></span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/" data-nav="/">Home</a></li>
+        <li><a href="/browse" data-nav="/browse">Browse items</a></li>
+        <li><a href="/report?type=lost" data-nav="/report">Report an item</a></li>
+        <li><a href="/#how" data-nav="/#how">How it works</a></li>
+      </ul>
+      <div class="nav-actions" id="nav-actions"></div>
+      <button class="icon-btn nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"></button>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="/" class="brand">
+            <span class="brand-mark" aria-hidden="true">L&amp;F</span>
+            <span class="brand-text"><strong>LGU Lost &amp; Found</strong><span>Lahore Garrison University</span></span>
+          </a>
+          <p>A community platform that helps LGU students, faculty and staff reunite with their belongings, quickly and safely.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="/browse?type=lost">Lost items</a></li>
+            <li><a href="/browse?type=found">Found items</a></li>
+            <li><a href="/browse?status=resolved">Success stories</a></li>
+            <li><a href="/#how">How it works</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Get started</h4>
+          <ul>
+            <li><a href="/report?type=lost">Report a lost item</a></li>
+            <li><a href="/report?type=found">Report a found item</a></li>
+            <li><a href="/dashboard">My dashboard</a></li>
+            <li><a href="/register">Create account</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Campus</h4>
+          <ul class="footer-contact">
+            <li><span data-icon="pin"></span><span>Lahore Garrison University, Sector C, DHA Phase VI, Lahore</span></li>
+            <li><span data-icon="globe"></span><a href="https://lgu.edu.pk" target="_blank" rel="noopener">lgu.edu.pk</a></li>
+            <li><span data-icon="clock"></span><span>Hand in found items to the campus Lost &amp; Found desk during office hours.</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          A student-built community project for the LGU community. It is not an official Lahore Garrison University website.
+          Campus photos by Ikhurramshahzad via Wikimedia Commons
+          (<a href="https://commons.wikimedia.org/wiki/File:Fountain_Ground_2020.jpg" target="_blank" rel="noopener">CC BY 4.0</a>,
+          <a href="https://commons.wikimedia.org/wiki/File:LGU.jpg" target="_blank" rel="noopener">CC BY-SA 4.0</a>), resized and cropped.
+        </p>
+        <p>© <span id="year"></span> LGU Lost &amp; Found</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-root" id="modal-root" aria-hidden="true"></div>
+  <div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+  <noscript><p style="padding:6rem 1rem;text-align:center">Please enable JavaScript to use LGU Lost &amp; Found.</p></noscript>
+</body>
+</html>
