@@ -1,0 +1,7 @@
+{
+  "_source": "Observed results of the final verification on 2026-12-07: npm test (once) and npm run test:e2e (5 consecutive full runs). Update these numbers if you rerun the tests.",
+  "api": { "passed": 47, "total": 47 },
+  "browser": { "passed": 29, "total": 29, "runs": 5 },
+  "note": "Guest, member and admin flows on desktop, tablet and mobile, plus axe-core accessibility checks. An intermittent failure found during testing was traced to timing bugs in the dialog code, fixed, and covered by new regression tests.",
+  "speakerNote": "During testing one browser test failed only now and then. We traced it to timing bugs in the dialog code, for example the cursor jumping out of the field you were typing in, fixed the app, and added regression tests. After the fix, all tests passed in five full runs in a row."
+}
